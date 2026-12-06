@@ -4,7 +4,6 @@
 <img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/7c868290-2a14-4350-94fc-73ec9446a83f" />
 
 
-
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
 ![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Microsoft%20Excel-success)
 ![Category](https://img.shields.io/badge/Category-Food%20%26%20Beverage%20Cost%20Accounting-orange)
@@ -108,21 +107,20 @@ We believe lasting professional trust starts with being completely upfront about
 
 ---
 
-## Choose Your Starting Point: Free Web Check vs. Preview vs. Full Excel Foundation
+## Choose Your Starting Point: Free Web Check vs. Full Excel Foundation
 
-| Feature & Capability | 🌐 Free Browser Demo | 👀 Google Sheets Preview | 📥 Full Microsoft Excel Toolkit |
-| :--- | :--- | :--- | :--- |
-| **Best Used For** | Quick 1-SKU sanity check to see hidden cost impact | Inspecting the modular layout & tabs before buying | Establishing your permanent, private factory cost foundation |
-| **Unlimited SKUs & Multi-Recipe BOMs** | Single-session only | Read-only sample data | ✅ Unlimited SKUs, recipes & packaging specs |
-| **Fixed vs. Variable Split & Contribution Margin** | Simplified estimate | View-only | ✅ Full Unit Economics, `Spending Map` & Break-Even |
-| **Full MOH, Utilities & Direct Labor Allocation** | Basic overhead slider | View-only | ✅ Complete Activity-Based Costing (ABC) engine |
-| **Swap In Real Figures (QuickBooks/Xero/Invoices)** | ❌ | ❌ | ✅ Copy-paste ready input tables |
-| **Centralized `Assumptions` & `Documentation` Guide** | ❌ | View-only | ✅ Built so your own team can maintain it independently |
-| **Save Historical Data Locally (100% Private)** | ❌ | ❌ | ✅ Offline `.xlsx` file on your own computer |
-| **Ongoing Bug Fixes & Version Updates** | Web demo | Sample only | ✅ Actively maintained flagship toolkit |
-| **Access Link** | [Open Free Web App](https://hyvoid.github.io/food-manufacturing-cost-calculator-excel/) | [View Sheet Preview](https://docs.google.com/spreadsheets/d/1KBjrayNC6CMx3_yJPp241IFD3kGqQRAT/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true) | [**Go to Product Page →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) |
+| Feature & Capability | 🌐 Free Browser Demo | 📥 Full Microsoft Excel Toolkit |
+| :--- | :--- | :--- |
+| **Best Used For** | Quick 1-SKU sanity check to see hidden cost impact | Establishing your permanent, private factory cost foundation |
+| **Unlimited SKUs & Multi-Recipe BOMs** | Single-session only | ✅ Unlimited SKUs, recipes & packaging specs |
+| **Fixed vs. Variable Split & Contribution Margin** | Simplified estimate | ✅ Full Unit Economics, `Spending Map` & Break-Even |
+| **Full MOH, Utilities & Direct Labor Allocation** | Basic overhead slider | ✅ Complete Activity-Based Costing (ABC) engine |
+| **Swap In Real Figures (QuickBooks/Xero/Invoices)** | ❌ | ✅ Copy-paste ready input tables |
+| **Centralized `Assumptions` & `Documentation` Guide** | ❌ | ✅ Built so your own team can maintain it independently |
+| **Save Historical Data Locally (100% Private)** | ❌ | ✅ Offline `.xlsx` file on your own computer |
+| **Ongoing Bug Fixes & Version Updates** | Web demo | ✅ Actively maintained flagship toolkit |
+| **Access Link** | [Open Free Web App](https://hyvoid.github.io/food-manufacturing-cost-calculator-excel/) | [**Go to Product Page →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) |
 
-> **Compatibility Note on Google Sheets Preview:** Because the production workbook uses modern Microsoft 365 Dynamic Array formulas (with zero VBA macros), the read-only Google Sheets preview may display occasional `#NAME?` warnings. These are preview-only differences between Google Sheets and Excel and do not occur when the downloaded `.xlsx` workbook is opened in Microsoft 365 Excel.
 
 ---
 
