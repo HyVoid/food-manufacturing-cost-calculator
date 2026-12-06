@@ -16,7 +16,7 @@ Originally engineered as a **Pre-Production Cost Accounting Foundation** for a l
 
 > 🌐 **Step 1 — Sanity-Check One SKU Free in Your Browser**
 > See how hidden labor, utilities, and overhead shift a single product's margin with zero signup:
-> → [Launch the Free Interactive Web COGS Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator-excel/)
+> → [Launch the Free Interactive Web COGS Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator/)
 >
 > 📥 **Step 2 — Own the Complete, Self-Maintainable Excel Cost Foundation**
 > Ready to unify your full SKU catalog, separate fixed vs. variable costs, and update real supplier figures locally in Excel?
@@ -119,7 +119,7 @@ We believe lasting professional trust starts with being completely upfront about
 | **Centralized `Assumptions` & `Documentation` Guide** | ❌ | ✅ Built so your own team can maintain it independently |
 | **Save Historical Data Locally (100% Private)** | ❌ | ✅ Offline `.xlsx` file on your own computer |
 | **Ongoing Bug Fixes & Version Updates** | Web demo | ✅ Actively maintained flagship toolkit |
-| **Access Link** | [Open Free Web App](https://hyvoid.github.io/food-manufacturing-cost-calculator-excel/) | [**Go to Product Page →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) |
+| **Access Link** | [Open Free Web App](https://hyvoid.github.io/food-manufacturing-cost-calculator/) | [**Go to Product Page →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) |
 
 
 ---
@@ -221,7 +221,7 @@ At **Theseus Workshop**, we take real-world operational and financial frameworks
 
 - 🛒 **Explore All Business Decision Toolkits:** [Visit the Official Theseus Workshop Store (theseusworkshop.com)](https://www.theseusworkshop.com)
 - 📥 **Get This Food Costing Foundation:** [View Product Details & Download on Theseus Workshop](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics)
-- 🌐 **Try the Free Browser Demo First:** [Open the Interactive Web Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator-excel/)
+- 🌐 **Try the Free Browser Demo First:** [Open the Interactive Web Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator/)
 
 ---
 
