@@ -1,166 +1,168 @@
-
-
 # Food Manufacturing Cost Calculator & Recipe Costing Excel Template (COGS, Overhead & SKU Unit Economics Spreadsheet)
-<img width="2880" height="1428" alt="image" src="https://github.com/user-attachments/assets/7c868290-2a14-4350-94fc-73ec9446a83f" />
 
+<img width="2880" height="1428" alt="Food Manufacturing Cost Calculator & Unit Economics Excel Toolkit preview" src="https://github.com/user-attachments/assets/7c868290-2a14-4350-94fc-73ec9446a83f" />
 
 ![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)
-![Platform](https://img.shields.io/badge/Platform-Web%20Browser%20%2B%20Microsoft%20Excel-success)
+![Platform](https://img.shields.io/badge/Platform-Browser%20Trial%20%2B%20Microsoft%20Excel%20365-success)
 ![Category](https://img.shields.io/badge/Category-Food%20%26%20Beverage%20Cost%20Accounting-orange)
 
-**Most growing food businesses don't just need "another recipe spreadsheet." Before scaling production or signing wholesale contracts, they need a reliable, self-maintainable Cost Accounting Foundation.**
+**Most growing food businesses do not just need "another recipe spreadsheet." Before scaling production or signing wholesale contracts, they need a reliable, self-maintainable Cost Accounting Foundation.**
 
 **Food Manufacturing Cost Calculator & Unit Economics Excel Toolkit** is a plug-and-play **food production costing system**, **recipe costing calculator**, and **CPG unit economics workbook** built for pre-production food startups, commercial bakeries, craft beverage makers, commissary kitchens, and co-packers.
 
-Originally engineered as a **Pre-Production Cost Accounting Foundation** for a launching food manufacturer—and stripped of client data into a transparent, zero-macro Microsoft Excel system—it establishes a **Single Source of Truth** across purchasing, production, and finance. Paste your recipes, supplier quotes, and facility bills to run the complete executive decision chain (**Selling Price → True COGS → Gross Margin → Contribution Margin → Break-Even Point**) in 60 seconds, with zero VBA lock-in and no $50,000 ERP required.
+Originally engineered as a **Pre-Production Cost Accounting Foundation** for a launching food manufacturer—and stripped of client data into a transparent, zero-macro Microsoft Excel 365 workbook—it establishes a **Single Source of Truth** across purchasing, production, and finance. Enter your recipes, supplier quotes, and facility bills to run the complete executive decision chain (**Selling Price → True COGS → Gross Margin → Contribution Margin → Break-Even Point**) locally in Excel, without VBA lock-in or an enterprise ERP system.
 
-> 🌐 **Step 1 — Sanity-Check One SKU Free in Your Browser**
-> See how hidden labor, utilities, and overhead shift a single product's margin with zero signup:
-> → [Launch the Free Interactive Web COGS Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator/)
+> **Try the workflow:** [Open the interactive browser trial experience](https://hyvoid.github.io/food-manufacturing-cost-calculator/) — Explore a representative single-SKU costing workflow in your browser to see how hidden labor, utilities, and overhead affect unit margin. This browser preview demonstrates the core costing logic; it does not include the full multi-SKU analysis capabilities of the Excel workbook.
 >
-> 📥 **Step 2 — Own the Complete, Self-Maintainable Excel Cost Foundation**
-> Ready to unify your full SKU catalog, separate fixed vs. variable costs, and update real supplier figures locally in Excel?
-> → [**Explore Full Features, Architecture & Get the Automated Excel Toolkit on Theseus Workshop**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) *(One-time purchase · Zero subscriptions · 30-day guarantee)*
+> **Use the Excel workbook:** [Explore full features & get the Automated Excel Toolkit on Theseus Workshop](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) — Own the complete 15-tab, locally maintained `.xlsx` foundation *(One-time purchase · Zero subscriptions · 30-day guarantee)*.
 
 ---
 
-## Why This Exists: Built From a Real Pre-Production Plant Launch
+## Browser Demo vs. Full Excel Toolkit at a Glance
 
-When food founders prepare to move into a commercial kitchen, launch a manufacturing facility, or scale into wholesale, they are usually forced to choose between two broken extremes: fragile DIY recipe sheets that miss half their costs, or $50,000 ERP systems and black-box consultant spreadsheets they cannot maintain themselves.
+This product is delivered as one complete **Microsoft Excel Toolkit (`.xlsx`)** supported by an **interactive Browser Demo (GitHub Pages)** trial experience. The Browser Demo lets you test how production overhead and labor shift a single SKU's margin in seconds, while the Excel Toolkit provides the complete 15-tab multi-SKU costing engine, Activity-Based overhead allocation, and fixed-versus-variable unit economics required for real operations.
 
-This workbook started as an institutional **Pre-Production Cost Accounting Setup** built to answer a launching CEO's real operational mandate—then refined so any independent operator can own the exact same architecture:
-
-1. **One Single Source of Truth (Not 3 Conflicting Spreadsheets):** Purchasing tracks supplier quotes, the kitchen logs batch yields, and accounting books utility bills in QuickBooks. This foundation unifies all of them into one consistent costing standard per batch, per SKU, and per sellable unit.
-2. **Engineered to "Maintain Yourselves" (Zero Black Boxes, Zero VBA):** Every global driver lives in a centralized `Assumptions` tab, paired with a plain-English `Documentation` guide explaining *why* each number is calculated the way it is and *which* cells to edit. Any founder, plant manager, or bookkeeper can maintain it for years without calling a consultant back.
-3. **Start With Estimates Today, Swap In Real Figures Tomorrow:** Built for both **pre-production planning** and **live factory operations**. When butter jumps 18%, packaging suppliers change, or batch volume doubles, you replace the raw inputs—and your entire SKU portfolio recalculates automatically.
-
----
-
-## Why Growing Food Brands Lose Money Even When Sales Climb (The 3 Industry Blind Spots)
-
-Even disciplined food operators who track every ingredient invoice are often blindsided when strong monthly revenue never shows up in their bank account. Three structural industry blind spots cause almost every profit leak:
-
-### 1. The "Recipe Cost vs. Fully-Loaded COGS" Illusion
-Most new operators price products by adding up raw ingredients and packaging.
-- **The Trap:** A jar of sauce uses **$1.20** in tomatoes, olive oil, glass, and labels, and sells wholesale for **$3.00**. On paper, that looks like a safe **60% gross margin ($1.80 profit)**.
-- **The Reality:** Commercial production consumes direct kitchen labor, oven gas, walk-in cooler electricity, washdown hours, equipment wear-and-tear, and inevitable batch shrinkage. Once real floor expenses are absorbed properly, that "48%–60% margin" frequently collapses to **15%–20%**—below the survival threshold once distributor discounts or retail deductions kick in.
-
-> **Real-World Floor Example:** A craft beverage producer priced a functional soda assuming a **48% gross margin** from liquid ingredients, cans, and labels. Once actual pasteurization run time, canning line labor, chiller electricity, and a 4% damaged-can scrap rate were allocated, the **true gross margin fell to 18%**. Every wholesale pallet shipped was actively losing cash.
-
-### 2. The "Free-Rider" (Cross-Subsidization) Trap
-When rent, utilities, and kitchen payroll sit inside one monthly lump sum in QuickBooks or Xero, your SKUs silently subsidize one another:
-- Your **fast, high-volume flagship SKU** (1 hour of cooking for 1,000 units) ends up paying the labor and electricity bills for a **slow, hand-prepped specialty SKU** (6 hours of labor for 200 units).
-- Without allocating shared **Manufacturing Overhead (MOH)** by real production drivers (batch hours, run time, or weight), you accidentally **overprice your best-seller** and **underprice the slow items** clogging your kitchen.
-
-### 3. Mixing Fixed and Variable Costs (The Contribution Margin & Break-Even Blind Spot)
-Many founders treat "cost per unit" as a static number—failing to separate **Variable Costs** (ingredients, packaging, and direct piece-rate inputs that rise with every unit produced) from **Fixed Costs** (facility rent, base overhead, and equipment depreciation that get diluted as volume scales).
-- Without separating fixed vs. variable costs and tracking **Contribution Margin** (Selling Price minus Variable Unit Cost), you cannot calculate your true **Break-Even Volume**, test how doubling batch sizes improves profit, or know the absolute lowest wholesale price you can safely accept.
+| Capability / Component | Browser Demo (Trial Experience) | Full Excel Toolkit (`.xlsx`) |
+|---|:---:|:---:|
+| **Best For** | Exploring a representative single-SKU costing workflow before adopting the workbook | Establishing a permanent, private factory cost accounting foundation across all SKUs |
+| **Privacy & Offline Use** | Browser-based interactive preview (do not enter confidential production data) | Runs 100% locally offline in Microsoft Excel (`.xlsx`) on your own computer |
+| **Save & Reuse Work** | Single-session preview only; no historical saving | Save unlimited local versions, periods, and scenario files |
+| **SKU Catalog & Multi-Recipe BOMs** | Single-SKU illustrative check | Unlimited SKUs, multi-ingredient BOM recipes, yield loss & packaging scrap specs |
+| **Manufacturing Overhead (MOH), Utilities & Labor Allocation** | Simplified overhead slider | Complete Activity-Based Costing (ABC) allocation engine by operational drivers |
+| **Fixed vs. Variable Split & `Spending Map`** | Simplified estimate | Explicit Fixed vs. Variable classification, Contribution Margin & dynamic Break-Even |
+| **Swap In Real Actuals (Invoices / QuickBooks / Xero)** | — | Copy-paste ready input tables (`Material Costs`, `Packaging Costs`, `Production Inputs`) |
+| **Centralized `Assumptions` & `Documentation` Manual** | — | Included—plain-English formula guide and assumption controls for self-maintenance |
+| **Executive Reporting (`Dashboard`, `COGS & Unit Cost`, `Margin & Break-even`)** | Basic single-SKU margin output | Full multi-SKU decision dashboards, wholesale price floors & batch-scaling analysis |
+| **Access / Delivery** | [Try Browser Demo →](https://hyvoid.github.io/food-manufacturing-cost-calculator/) | [**Get the Excel Toolkit →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) *(One-time purchase)* |
 
 ---
 
-## "I Understand the Logic Now—Why Not Just Build My Own Spreadsheet?"
+## What It Helps You Track
 
-Once you see why ingredient-only sheets fail, it is tempting to open a blank Excel file and add a few extra columns for rent and labor.
+Food manufacturers lose margin when ingredient tracking, kitchen labor, and facility bills live in separate places. The full Excel workbook connects raw operational inputs to SKU-level financial decisions:
 
-In practice, food manufacturing looks like one simple question (*"What does one unit cost, and what should I charge?"*), yet **six interlocking variables shift simultaneously on every production run**:
+| User Question / Operational Problem | What the Workbook Handles | Result or Decision Supported |
+|---|---|---|
+| **What does one sellable unit actually cost to produce?** | Consolidates `BOM / Recipe` quantities, yield loss factors, `Material Costs`, `Packaging Costs`, and line scrap rates alongside direct labor and overhead. | True **Fully-Loaded COGS** per batch and per sellable SKU (`COGS & Unit Cost`). |
+| **Are our wholesale prices actually profitable after distributor cuts?** | Runs the complete chain from Selling Price through True COGS, Gross Margin, and Contribution Margin across your full `SKU Master`. | Defensible wholesale price floors and channel margin verification (`Margin & Break-even`). |
+| **Which SKUs are consuming disproportionate kitchen time and energy?** | Allocates `Direct Labor`, `Utilities & Other Costs`, and `Manufacturing Overhead` using real operational drivers (batch run hours, prep/washdown time, or output volume). | Fair Activity-Based Cost Allocation that eliminates SKU cross-subsidization (`Cost Allocation Engine`). |
+| **How many units must we sell each month to break even?** | Separates Variable unit costs from Fixed facility overhead inside `Assumptions` and `Manufacturing Overhead`. | Dynamic **Contribution Margin**, **Monthly Break-Even Volume**, and fixed-cost dilution visibility (`Spending Map` & `Margin & Break-even`). |
+| **What happens to margins when butter, jars, or wages jump?** | Centralizes supplier quotes, wage rates, and utility rates in structured input tables linked via native Dynamic Arrays. | Instant portfolio-wide margin recalculation without rebuilding formulas (`Dashboard`). |
+| **How do we transition from pre-launch estimates to live factory actuals?** | Keeps all baseline parameters in `Assumptions` and operational logs in `Production Inputs`, documented in plain English in `Documentation`. | One auditable **Single Source of Truth** that founders, plant managers, and bookkeepers can maintain independently. |
 
-1. **BOM & Volatile Supplier Pricing:** Converting bulk procurement units (kg, lbs, cases) into exact per-SKU recipes while vendor prices fluctuate month to month.
-2. **Cooking Yield Loss & Packaging Scrap:** Accounting for kettle boil-off, roast shrinkage, crushed cans, torn pouches, and misprinted labels that standard recipe sheets miss.
-3. **Direct Labor vs. Setup & Sanitation Time:** Capturing active production hours alongside prep, washdown, and SKU changeover labor.
-4. **Fair Overhead & Utility Allocation (MOH):** Distributing shared energy, refrigeration, and facility overhead via real operational drivers instead of inaccurate even-split averages.
-5. **Fixed vs. Variable Cost Separation:** Splitting every expense so your **Contribution Margin** and **Monthly Break-Even Point** update automatically as batch sizes scale.
-6. **Continuous Real-Data Maintenance:** Updating one supplier rate or monthly utility bill without breaking fragile `VLOOKUP`s or losing historical comparability.
-
-**The DIY Spreadsheet Risk:** When wired manually, one missed shrink factor, one broken lookup, or one misclassified fixed expense silently distorts unit costs by **15% to 25%**. Worse, every time you launch a new SKU or supplier prices jump, you burn days debugging formulas instead of running your operation.
-
-**Why This Toolkit Exists:** We pre-engineered the entire **Manufacturing Cost Accounting & Unit Economics** architecture—from centralized assumptions through Activity-Based Cost Allocation to Contribution Margin and Break-Even dashboards—so you can drop in your own operational numbers and operate with the financial visibility of a seasoned plant controller.
+*Note: The interactive Browser Demo lets you preview how labor, utilities, and overhead affect a single product's margin. Multi-SKU BOM consolidation, Activity-Based Cost Allocation, Fixed vs. Variable `Spending Map`, and live actuals tracking require the full Excel workbook.*
 
 ---
 
-## Common Food Costing Challenges vs. Automated Excel Cost Foundation
+## Quick Start Workflow
 
-| Operational Challenge on the Floor | Why Basic Recipe Sheets Fail | How This Automated Excel Foundation Solves It |
-| :--- | :--- | :--- |
-| **Fragmented, conflicting cost numbers** *(No Single Source of Truth)* | Purchasing, kitchen, and accounting keep separate files with undocumented assumptions. | Establishes one unified costing standard with centralized `Assumptions` and a plain-English `Documentation` guide. |
-| **Pricing from recipe ingredients alone** *(Recipe Cost vs. True COGS)* | Ignores the 25%–45% of real unit cost coming from direct labor, utilities, sanitation, and overhead. | Consolidates **BOM ingredients, packaging scrap, direct labor, utilities, and MOH** into True Fully-Loaded COGS. |
-| **Blind to how volume affects profit** *(Fixed vs. Variable & Break-Even)* | Treats all costs as flat per-unit numbers, hiding how batch scaling dilutes fixed factory expenses. | Explicitly splits **Fixed vs. Variable Costs** (`Spending Map`) to drive **Contribution Margin** and dynamic **Break-Even Analysis**. |
-| **Negotiating wholesale deals in the dark** *(CPG Wholesale Pricing)* | Accepting a 30%–50% distributor margin cut without knowing your true cost floor drains cash per case. | Runs the full chain (**Price → COGS → Gross Margin → Contribution Margin → Break-Even**) to protect every SKU's price floor. |
-| **Rebuilding sheets when supplier prices jump** *(Static Spreadsheet Fatigue)* | When butter, jars, or wages rise, owners lose days fixing broken formulas across disconnected tabs. | **Swap in real figures once** in clean input tables—modern Dynamic Arrays recalculate every SKU and dashboard instantly. |
-| **Black-box consultant spreadsheets** *(Low Maintainability)* | Opaque VBA macros break easily and keep small businesses dependent on external consultants. | **100% native Microsoft 365 formulas**—transparent, auditable, and built so your own team can maintain it long-term. |
+You do not need an accounting background or formula-editing skills to operate the Excel workbook:
+
+1. **Step 1 — Establish Your Cost Foundation (`Assumptions` & `SKU Master`):** Enter your baseline hourly labor rates, monthly utility estimates, fixed vs. variable overhead classifications, and SKU pack specifications in shaded input cells—guided by the built-in `Documentation` sheet.
+2. **Step 2 — Start With Estimates Today, Swap In Real Figures Tomorrow:** Paste your **BOM recipes**, supplier raw material quotes, packaging prices, scrap rates, and batch production logs directly from vendor quotes, **QuickBooks, Xero, or Shopify** into the structured input tabs.
+3. **Step 3 — Review Automated Unit Economics & Break-Even Clarity:** Open `Dashboard`, `COGS & Unit Cost`, `Margin & Break-even`, and `Spending Map` to inspect exact per-SKU Gross Margin, **Contribution Margin**, wholesale price floors, and fixed-cost dilution.
+4. **Step 4 — Refresh in 60 Seconds Whenever Reality Changes:** When supplier prices rise, packaging changes, or batch sizes double, update the raw input cells once—every cost pool, SKU unit cost, and break-even target recalculates automatically.
+
+> **Browser Trial vs. Full Excel Workflow:** You can explore a simplified version of **Step 3** on a single product inside the [Browser Demo](https://hyvoid.github.io/food-manufacturing-cost-calculator/) to see how hidden conversion costs impact margin. Setting up a persistent `SKU Master`, pasting multi-ingredient BOMs, allocating shared factory overhead across SKUs, and updating monthly actuals take place in the **Full Excel Toolkit (`.xlsx`)**.
 
 ---
 
-## Honest Boundaries: What This Excel Foundation Solves (and What It Doesn't)
+## The Business Logic & Methodology
 
-We believe lasting professional trust starts with being completely upfront about what a spreadsheet can—and cannot—do for a food business. This workbook is a **Manufacturing Cost Accounting & Unit Economics Decision Engine**, not an enterprise ERP system:
+When food founders move into a commercial kitchen, launch a production facility, or scale into wholesale, they usually face two extremes: fragile DIY recipe sheets that miss half their costs, or $50,000 ERP systems and black-box consultant spreadsheets they cannot maintain themselves.
+
+This workbook translates an institutional **Pre-Production Cost Accounting Setup** into three practical operating principles:
+
+1. **One Single Source of Truth (Not 3 Conflicting Spreadsheets):** Purchasing tracks supplier quotes, the kitchen logs batch yields, and accounting books utility bills in QuickBooks. This foundation unifies all three into one consistent costing standard per batch, per SKU, and per sellable unit.
+2. **Engineered to Maintain Yourselves (Zero Black Boxes, Zero VBA):** Every global driver lives in `Assumptions`, paired with a plain-English `Documentation` guide explaining *why* each number is calculated the way it is and *which* cells to edit.
+3. **Start With Estimates Today, Swap In Real Figures Tomorrow:** Built for both pre-production planning and live operations—swap estimates for real invoices and batch logs as your plant comes online.
+
+### The Industry Logic Behind Food Manufacturing Costing (and 3 Costly Blind Spots)
+
+> **Core Operational Principle:** *In commercial food manufacturing, revenue growth only generates cash when every SKU covers both its direct variable inputs and its fair share of production labor, yield loss, utilities, and facility overhead.*
+
+Even disciplined operators who track every ingredient invoice can see monthly revenue climb while bank balances stagnate. Three recurring structural blind spots explain most margin leaks:
+
+#### 1. The "Recipe Cost vs. Fully-Loaded COGS" Illusion
+- **What happens in practice:** An operator prices a product by summing raw ingredients and primary packaging. *Illustrative example:* A jar of sauce uses **$1.20** in tomatoes, olive oil, glass, and labels, and sells wholesale for **$3.00**—appearing to deliver a **60% gross margin ($1.80 per jar)**.
+- **Why the common approach fails:** Ingredient-only sheets omit direct kitchen labor, oven gas, walk-in cooler electricity, washdown hours, equipment wear-and-tear, and inevitable batch shrinkage.
+- **The consequence:** Once real floor conversion costs are absorbed, a projected 48%–60% margin can shrink to **15%–20%**—leaving little or no buffer for distributor margins or retail deductions. *Illustrative example:* A craft beverage maker pricing a functional soda at an assumed **48% margin** from liquid, cans, and labels can drop to an **18% true gross margin** once pasteurization time, canning line labor, chiller electricity, and a 4% damaged-can scrap rate are included.
+- **How this workbook addresses it:** Consolidates BOM ingredients, yield loss, packaging scrap, direct labor, utilities, and manufacturing overhead into **True Fully-Loaded COGS** on `COGS & Unit Cost`.
+
+#### 2. The "Free-Rider" (Cross-Subsidization) Trap
+- **What happens in practice:** Rent, utilities, and kitchen payroll sit inside monthly lump-sum accounts in QuickBooks or Xero without SKU-level allocation.
+- **Why the common approach fails:** Treating overhead as a flat average or unallocated pool hides the massive differences in production complexity across products. A fast flagship SKU (e.g., 1 hour of cooking for 1,000 units) absorbs the labor and energy cost of a slow, hand-prepped specialty SKU (e.g., 6 hours for 200 units).
+- **The consequence:** Operators overprice their fastest, most scalable best-sellers while underpricing labor-intensive items that bottleneck kitchen capacity.
+- **How this workbook addresses it:** Uses Activity-Based drivers inside `Cost Allocation Engine` to assign shared **Manufacturing Overhead (MOH)**, utilities, and crew time according to actual batch hours, run time, or production drivers.
+
+#### 3. Mixing Fixed and Variable Costs (The Contribution Margin & Break-Even Blind Spot)
+- **What happens in practice:** Founders treat "cost per unit" as a static figure regardless of monthly production volume or batch size.
+- **Why the common approach fails:** It conflates **Variable Costs** (ingredients, packaging, and direct piece-rate inputs that scale with every unit produced) with **Fixed Costs** (facility rent, base overhead, and equipment depreciation that dilute as volume rises).
+- **The consequence:** Without isolating **Contribution Margin** (Selling Price minus Variable Unit Cost), you cannot calculate an accurate **Break-Even Volume**, model how larger batch runs lower unit cost, or determine your true wholesale floor price.
+- **How this workbook addresses it:** Explicitly tags every cost pool as Fixed or Variable in `Assumptions` and `Manufacturing Overhead`, automatically generating `Spending Map` and dynamic Break-Even scenarios on `Margin & Break-even`.
+
+### Why Understanding the Costing Logic Is Easy — But Applying It Yourself Breaks Down
+
+On paper, food costing sounds like one straightforward question: *"What does one unit cost, and what should I charge?"* In live operations, six interlocking variables shift simultaneously on every production run. When wired manually in an ad-hoc spreadsheet, one missed shrink factor, broken lookup, or misclassified fixed expense can quietly distort unit costs and force hours of debugging whenever a new SKU launches or supplier prices move.
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet / Manual Process | How This Workbook Handles It |
+|---|---|---|
+| **BOM & Volatile Supplier Pricing** | Bulk purchase units (kg, lbs, cases) are manually converted inside scattered recipe tabs; when vendor quotes shift, formulas break or go stale. | Separates `BOM / Recipe` quantities from live vendor pricing in `Material Costs`, cascading updates automatically via `XLOOKUP` and Dynamic Arrays. |
+| **Cooking Yield Loss & Packaging Scrap** | Kettle boil-off, roast shrinkage, crushed cans, torn pouches, and misprinted labels are omitted or inconsistently hard-coded. | Incorporates explicit yield loss factors in `BOM / Recipe` and line scrap rates in `Packaging Costs` directly into unit COGS. |
+| **Direct Labor vs. Setup & Sanitation Time** | Only active cooking minutes are counted, ignoring prep, SKU changeover, and washdown hours that consume real payroll. | Captures wage rates, active run crew hours, and setup/sanitation parameters in `Direct Labor` and `Production Inputs`. |
+| **Shared Overhead & Utility Allocation (MOH)** | Facility bills are either left out of SKU pricing entirely or divided equally across units, penalizing fast, high-volume SKUs. | Routes `Manufacturing Overhead` and `Utilities & Other Costs` through `Cost Allocation Engine` using configurable operational drivers. |
+| **Fixed vs. Variable Cost Separation** | All expenses are bundled into a single static unit cost, hiding how scaling batch volume dilutes fixed overhead. | Tags Fixed vs. Variable behavior in `Assumptions` to power `Spending Map`, Contribution Margin, and dynamic `Margin & Break-even` targets. |
+| **Continuous Real-Data Maintenance** | Adding SKUs or pasting new monthly batches requires dragging fragile `VLOOKUP` formulas down rows and risks silent range errors. | Uses strictly unidirectional data flow and native Microsoft 365 Dynamic Arrays (`LET`, `LAMBDA`, `FILTER`, `MAP`, `HSTACK`) so tables expand cleanly without VBA. |
+
+### Everyday DIY Recipe Sheets vs. This Automated Excel Foundation
+
+| Real-World Challenge | Common DIY / Manual Approach | How This Automated Excel Foundation Handles It |
+|---|---|---|
+| **Fragmented, conflicting cost numbers** *(No Single Source of Truth)* | Purchasing, kitchen, and accounting maintain separate files with undocumented assumptions that drift out of sync. | Establishes one unified costing standard with centralized `Assumptions` and a plain-English `Documentation` guide. |
+| **Pricing from recipe ingredients alone** *(Recipe Cost vs. True COGS)* | Tracks raw ingredients and packaging well, but leaves out direct labor, utilities, sanitation, and facility overhead. | Consolidates **BOM ingredients, packaging scrap, direct labor, utilities, and MOH** into True Fully-Loaded COGS. |
+| **Blind to how volume affects profit** *(Fixed vs. Variable & Break-Even)* | Treats all unit costs as flat numbers, making it difficult to model batch scaling or fixed-cost dilution. | Explicitly splits **Fixed vs. Variable Costs** (`Spending Map`) to drive **Contribution Margin** and dynamic **Break-Even Analysis**. |
+| **Negotiating wholesale deals in the dark** *(CPG Wholesale Pricing)* | Accepts 30%–50% distributor margin cuts based on rough markups without verifying the true cash cost floor. | Runs the full decision chain (**Price → COGS → Gross Margin → Contribution Margin → Break-Even**) for every SKU. |
+| **Rebuilding sheets when supplier prices jump** *(Static Spreadsheet Fatigue)* | Requires editing multiple disconnected recipe tabs and manually checking broken references when inputs change. | **Swap in real figures once** in structured input tables—Dynamic Arrays recalculate every SKU and dashboard automatically. |
+| **Opaque consultant models** *(Low Maintainability)* | Relies on locked VBA macros or complex nested workbooks that break easily and require external help to modify. | **100% native Microsoft 365 formulas**—transparent, auditable, and structured so your internal team can maintain it long-term. |
+
+---
+
+## Who This Toolkit Is Built For & Supported Scenarios
+
+Designed for food and beverage operators anywhere from **pre-launch commercial kitchen planning** to **50,000+ units/month batch production**—working cleanly alongside QuickBooks, Xero, or Shopify without enterprise ERP overhead:
+
+- **Pre-Production Food Startups & Kitchen Launchers:** Establishing a clean *Pre-Production Cost Accounting Foundation* before signing a kitchen lease, printing retail labels, or pitching distributors and investors.
+- **Small Food Business Owners & Cottage Food Producers:** Transitioning from home kitchens into shared commissaries and verifying unit economics before quoting wholesale accounts.
+- **Commercial Bakeries, Roasteries & Pastry Commissaries:** Measuring how oven bake times, hand-shaping labor, and dough or roast yield loss shift daily SKU profitability.
+- **Craft Breweries, Kombucha & Beverage Bottlers:** Quantifying how fermentation shrinkage, canning line speed, cold-chain electricity, and tank depreciation change true cost per can or bottle.
+- **Packaged Snacks, Sauces, Spices & Frozen CPG Brands:** Testing packaging changes, supplier inflation, batch scaling, and wholesale margin tiers before committing to production runs.
+- **Co-Packers, Contract Manufacturers & Fractional CFOs:** Calculating accurate minimum order quantities (MOQs), setup/washdown fees, and self-maintainable client costing models quickly.
+
+### Scope & Honest Boundaries: What This Workbook Solves (and What It Doesn't)
+
+This workbook is a **Manufacturing Cost Accounting & Unit Economics Decision Engine**, not an enterprise ERP system. Understanding its boundaries ensures it fits your operational stage:
 
 | Business Need | Handled by This Excel Toolkit? | Practical Explanation |
-| :--- | :--- | :--- |
+|---|---|---|
 | **Unified Cost Structure & Automated COGS** | ✅ **Yes — Fully Solved** | Standardized cost pools for raw materials, packaging, direct labor, utilities, and manufacturing overhead. |
 | **SKU Unit Cost & Overhead Allocation** | ✅ **Yes — Fully Solved** | BOM-driven costing plus Activity-Based allocation of shared plant expenses down to each individual SKU. |
 | **Fixed vs. Variable Split & Spending Map** | ✅ **Yes — Fully Solved** | Clear cost-behavior classification showing which costs scale per unit versus dilute as production volume grows. |
 | **Gross Margin, Contribution Margin & Break-Even** | ✅ **Yes — Fully Solved** | Complete Unit Economics engine for wholesale price floors, batch-size scenarios, and profitability audits. |
 | **Dynamic Real-Data Updates & Documented Rules** | ✅ **Yes — Fully Solved** | Centralized `Assumptions` plus a plain-English `Documentation` sheet so non-technical teams can maintain it independently. |
-| **Supplier Price Negotiation & Procurement Policy** | ⚠️ **Requires Management Process** | The workbook instantly quantifies the margin impact of supplier hikes; negotiating better vendor terms requires purchasing discipline. |
+| **Supplier Price Negotiation & Procurement Policy** | ⚠️ **Requires Management Process** | The workbook quantifies the exact margin impact of supplier hikes; negotiating vendor terms remains a purchasing responsibility. |
 | **Monthly Bookkeeping & Expense Discipline** | ⚠️ **Requires Accounting Routine** | Works alongside QuickBooks or Xero—your team still needs consistent monthly expense logging to feed accurate actuals. |
-| **Multi-Department Approvals & Live ERP Integration** | ❌ **Out of Scope (Enterprise ERP)** | Built specifically for pre-production startups and agile producers who need clarity *before* investing $50,000+ in ERP software. |
+| **Multi-Department Approvals & Live ERP Integration** | ❌ **Out of Scope (Enterprise ERP)** | Built for pre-production startups and agile producers who need cost clarity *before* investing in enterprise ERP software. |
 
 ---
 
-## Choose Your Starting Point: Free Web Check vs. Full Excel Foundation
-
-| Feature & Capability | 🌐 Free Browser Demo | 📥 Full Microsoft Excel Toolkit |
-| :--- | :--- | :--- |
-| **Best Used For** | Quick 1-SKU sanity check to see hidden cost impact | Establishing your permanent, private factory cost foundation |
-| **Unlimited SKUs & Multi-Recipe BOMs** | Single-session only | ✅ Unlimited SKUs, recipes & packaging specs |
-| **Fixed vs. Variable Split & Contribution Margin** | Simplified estimate | ✅ Full Unit Economics, `Spending Map` & Break-Even |
-| **Full MOH, Utilities & Direct Labor Allocation** | Basic overhead slider | ✅ Complete Activity-Based Costing (ABC) engine |
-| **Swap In Real Figures (QuickBooks/Xero/Invoices)** | ❌ | ✅ Copy-paste ready input tables |
-| **Centralized `Assumptions` & `Documentation` Guide** | ❌ | ✅ Built so your own team can maintain it independently |
-| **Save Historical Data Locally (100% Private)** | ❌ | ✅ Offline `.xlsx` file on your own computer |
-| **Ongoing Bug Fixes & Version Updates** | Web demo | ✅ Actively maintained flagship toolkit |
-| **Access Link** | [Open Free Web App](https://hyvoid.github.io/food-manufacturing-cost-calculator/) | [**Go to Product Page →**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics) |
-
-
----
-
-## How It Works: From Pre-Production Assumptions to Live Monthly Decisions
-
-You do not need an accounting background or formula-editing skills to operate this system:
-
-1. **Step 1 — Establish Your Cost Foundation (`Assumptions` & `SKU Master`):** Enter your baseline hourly labor rates, monthly utilities, fixed vs. variable overhead classifications, and SKU specifications in clearly shaded input cells—guided by the built-in `Documentation` sheet.
-2. **Step 2 — Start With Estimates Today, Swap In Real Figures Tomorrow:** Paste your **BOM recipes**, supplier material prices, packaging specs, and batch production logs directly from vendor quotes, **QuickBooks, Xero, or Shopify**.
-3. **Step 3 — Read Full Unit Economics & Break-Even Clarity:** Open `Dashboard`, `COGS & Unit Cost`, `Margin & Break-even`, and `Spending Map` to review exact per-SKU Gross Margin, **Contribution Margin**, wholesale price floors, and fixed-cost dilution.
-4. **Step 4 — Refresh in 60 Seconds Whenever Reality Changes:** Supplier raised jar prices? Doubled your batch size? Update the input cells—every cost pool, SKU margin, and break-even target recalculates instantaneously.
-
-> **Build a real cost foundation once—and stop rebuilding broken spreadsheets every time supplier prices move.**
-> Explore full screenshots, module walkthroughs, and download the complete plug-and-play workbook:
->
-> 👉 [**View the Full Food Manufacturing Cost & Unit Economics Excel Toolkit on Theseus Workshop**](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-cost-calculator)
-
----
-
-## Who This Toolkit Is Built For (Pre-Production & Live F&B Operations)
-
-Designed for operators anywhere from **pre-launch commercial kitchen planning** to **50,000+ units/month batch production**—working cleanly alongside QuickBooks, Xero, or Shopify without enterprise ERP overhead:
-
-- **Pre-Production Food Startups & Kitchen Launchers:** Establishing a clean *Pre-Production Cost Accounting Foundation* before turning on the ovens, printing retail labels, or pitching distributors and investors.
-- **Small Food Business Owners & Cottage Food Producers:** Moving from home kitchens into shared commissaries and verifying unit economics before quoting wholesale accounts.
-- **Commercial Bakeries, Roasteries & Pastry Commissaries:** Measuring how oven bake times, hand-shaping labor, and dough or roast yield loss shift daily SKU profitability.
-- **Craft Breweries, Kombucha & Beverage Bottlers:** Quantifying how fermentation shrinkage, canning line speed, cold-chain electricity, and tank depreciation change true cost per can or bottle.
-- **Packaged Snacks, Sauces, Spices & Frozen CPG Brands:** Testing packaging changes, supplier inflation, batch scaling, and wholesale margin tiers before committing to production runs.
-- **Co-Packers, Contract Manufacturers & Fractional CFOs:** Calculating accurate minimum order quantities (MOQs), setup/washdown fees, and self-maintainable client costing models in under an hour.
-
----
-
-## Technical Architecture
+## Technical Details
 
 <details>
-<summary>For accountants, FP&A practitioners, and Excel developers (Click to expand 15-tab architecture & functions)</summary>
+<summary>Expand for 15-tab workbook architecture, unidirectional data flow, Excel 365 functions & browser trial notes</summary>
 
 ### Modular Workbook Architecture (15 Structured Tabs)
 
-The workbook uses a clean, unidirectional architecture separating centralized assumptions, operational inputs, automated cost allocation, executive decision views, and plain-English maintenance documentation:
+The Full Excel Toolkit uses a unidirectional architecture separating centralized assumptions, operational inputs, automated cost allocation, executive decision views, and plain-English maintenance documentation:
 
 ```text
 Governance & Self-Maintenance Layer
@@ -195,116 +197,79 @@ Decision & Executive Layer
 Assumptions & Master Data → Live Input Tables (BOM / Costs / Batches) → Cost Allocation Engine → True SKU COGS → Contribution Margin & Break-Even → Executive Dashboard
 ```
 
-This strictly unidirectional flow prevents circular references and makes every calculation fully auditable by external bookkeepers or CPAs.
+This strictly unidirectional flow prevents circular references and keeps every calculation transparent and auditable for internal reviews, bookkeepers, or CPAs.
 
 ### Modern Excel Functions Used (Zero VBA / Macros)
 
-Built for **Microsoft 365**, the toolkit relies exclusively on native **Dynamic Arrays** so non-technical teams never have to maintain VBA code or drag formulas down rows:
+Built for **Microsoft 365**, the toolkit relies exclusively on native **Dynamic Arrays** so teams do not have to maintain VBA macros or manually drag formulas down rows:
 
 - `XLOOKUP`, `FILTER`, `UNIQUE`, `LET`, `LAMBDA`, `MAP`, `HSTACK`, `SUMIFS`
 
-As you add new SKUs or paste hundreds of new monthly production rows, analysis ranges expand automatically—delivering a truly self-maintainable system.
+As you add new SKUs or paste new monthly production rows, analysis ranges expand automatically.
+
+### Browser Trial Implementation Scope
+
+The GitHub Pages trial (`https://hyvoid.github.io/food-manufacturing-cost-calculator/`) is a lightweight interactive browser preview designed solely to demonstrate single-SKU cost stacking (ingredients, packaging, labor, utilities, and overhead). It intentionally omits the 15-tab workbook structure, multi-SKU BOM tables, Activity-Based allocation engine, Fixed vs. Variable `Spending Map`, and local `.xlsx` data persistence.
 
 </details>
+
+---
+
+## Questions, Feedback & Ongoing Product Updates
+
+This product is maintained and improved through practical use and operator feedback. Use the channels below to keep reproducible technical defects separate from general usage questions and product ideas:
+
+- **Questions & workflow fit:** [Ask a question in the Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas & improvements:** [Suggest an improvement or discuss a use case](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a bug or issue:** [Open a Food Manufacturing Cost Calculator bug report](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel/issues/new?template=bug-report.yml) *(include the affected workflow, Excel version/environment, and steps to reproduce)*
+- **Product updates & changelog:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+
+*Privacy & safe examples reminder: Share anonymized or synthetic sample data only. Do not publish proprietary recipes, supplier pricing quotes, customer or distributor contracts, employee wage records, unredacted QuickBooks/Xero exports, bank statements, invoices, credentials, or complete production datasets in public GitHub Issues or Discussions. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually sufficient to reproduce an issue. For the browser trial experience, do not enter confidential production data unless you have independently verified its current privacy and data-handling behavior; this README does not claim that browser inputs are processed solely on your device or never transmitted or retained.*
 
 ---
 
 ## About Theseus Workshop
 
-**Enterprise-grade business logic shouldn't stay locked inside $50,000 ERPs or expensive consulting decks.**
+**Practical industry frameworks, simplified into everyday Excel tools.**
 
-At **Theseus Workshop**, we take real-world operational and financial frameworks—across **manufacturing & lean operations, supply chain & landed cost pricing, cash flow management, construction & real estate, and financial compliance**—and turn them into transparent, zero-macro Excel foundations that independent founders and small businesses can afford, understand, and maintain themselves.
+Theseus Workshop turns established business and operational logic into practical, transparent decision tools. Our focus is to make rigorous analysis accessible through familiar, zero-macro spreadsheets—with clear workflows, documented assumptions, and without unnecessary enterprise software complexity.
 
-- **Institutional Rigor, Everyday Clarity:** Built from real executive decision workflows, translated into plain English so you gain CFO-level visibility in minutes.
-- **Own Your System (No Black Boxes):** Every assumption is documented, every formula is inspectable, and your sensitive business data stays 100% local on your computer.
-- **Actively Maintained Flagship Tools:** We continuously refine and patch our core toolkits based on real operator feedback to earn your long-term trust.
+- **Get this tool:** [Food Manufacturing Cost & Unit Economics Excel Toolkit](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics)
+- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
 
-- 🛒 **Explore All Business Decision Toolkits:** [Visit the Official Theseus Workshop Store (theseusworkshop.com)](https://www.theseusworkshop.com)
-- 📥 **Get This Food Costing Foundation:** [View Product Details & Download on Theseus Workshop](https://www.theseusworkshop.com/l/wtcwzb?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=food-manufacturing-unit-economics)
-- 🌐 **Try the Free Browser Demo First:** [Open the Interactive Web Calculator](https://hyvoid.github.io/food-manufacturing-cost-calculator/)
+### Companion Tools
 
----
+Explore adjacent Excel workflows that support related stages of food production, wholesale pricing, and e-commerce cash management:
 
-## Explore Other Business Decision Toolkits in This Series
-
-Running a small operation rarely stops at one decision. Explore our other plug-and-play Excel workflows organized by business scenario:
-
-<details open>
-<summary><strong>🍽️ Food, Retail & E-Commerce Profitability</strong></summary>
-
-- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — *Is the shop genuinely profitable after all ingredient, labor, and operating costs?* — Connect recipe costing, sales, inventory consumption, and operating expenses into a unified profitability and cash flow framework.
-- **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — *Which operational commitments will create a cash problem in the next twelve weeks?* — Connect Shopify sales, bank transactions, advertising spend, and inventory purchasing into a unified cash flow decision framework.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — *Is each Shopify storefront actually profitable once true SKU-level costs, shared expenses, and bank charges are reconciled?* — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a trustworthy monthly P&L.
-- **[ecommerce-profit-calculator-excel](https://github.com/HyVoid/ecommerce-profit-calculator-excel)** — *Which orders are actually profitable after all hidden costs and where is money leaking across channels and currencies?* — Reconstruct true order-level profitability by reconciling sales payouts, shipping costs, payment fees, and marketplace commissions across multi-channel e-commerce operations.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — *What actually changed in the business this period and which products or keywords drove the change?* — Transform Amazon Seller Central SQP and Sellerboard exports into standardized executive business reviews.
-
-</details>
-
-<details>
-<summary><strong>📦 Supply Chain, Landed Cost, Logistics & B2B Pricing</strong></summary>
-
-- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — *What is the true net margin on each SKU once actual landed costs and retailer deductions are accounted for?* — Reconcile PO-estimated landed costs against actual freight, duty, FX, and drayage charges while auditing retailer remittance deductions to expose SKU-level net margin.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — *Which wholesale prices and customer segments actually preserve margin once freight, duties, payment terms, and FX are fully costed?* — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to simulate cross-border wholesale profitability.
-- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — *What should we charge for a custom label order at each quantity tier to stay competitive and profitable?* — Calculate parametric label pricing by modeling substrate square-inch costs, setup charges, and quantity-tier discount breaks against competitor benchmarks.
-- **[Revenue-Management-Decision-Engine](https://github.com/HyVoid/Revenue-Management-Decision-Engine)** — *Has enough meaningful information changed to justify a pricing adjustment?* — Govern pricing recommendations through configurable guard rails that prevent unnecessary revenue volatility.
-- **[freight-forwarder-job-costing-excel](https://github.com/HyVoid/freight-forwarder-job-costing-excel)** — *Which freight bookings are actually profitable after all costs, fees, and currency conversion?* — Measure booking-level freight profitability by reconciling revenue, COGS, bank fees, and container costs across mixed-currency transactions.
-- **[cross-entity-logistics-console](https://github.com/HyVoid/cross-entity-logistics-console)** — *Which containers and customers are actually profitable across customs and fleet operations?* — Consolidate customs clearance and fleet execution data into a single container-level profitability view.
-- **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — *Which trade flows are actually profitable after currency effects?* — Measure multi-currency trade profitability across cross-border operations.
-
-</details>
-
-<details>
-<summary><strong>💰 Cash Flow Management, Cost Allocation & Financial Compliance</strong></summary>
-
-- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — *Why is cash always tight?* — Forecast future liquidity under changing operational and financial assumptions.
-- **[3-statement-financial-model-excel](https://github.com/HyVoid/3-statement-financial-model-excel)** — *What will our financial statements look like under different operating and financing scenarios?* — Forecast integrated financial statements by linking revenue, expenses, working capital, and debt into a unified model.
-- **[Personal-Business-Dual-Track-Budget-Manager](https://github.com/HyVoid/Personal-Business-Dual-Track-Budget-Manager)** — *Where is personal and business cash being mixed or misallocated?* — Separate personal and business cash flows into independently tracked budget tracks.
-- **[multi-entity-expense-allocation](https://github.com/HyVoid/multi-entity-expense-allocation)** — *Are shared costs being allocated fairly across entities or are some assets overburdened while others escape their true cost exposure?* — Distribute supplier invoices across multiple legal entities and operating assets using configurable allocation methodologies.
-- **[assisted-living-cost-allocation-excel](https://github.com/HyVoid/assisted-living-cost-allocation-excel)** — *How much of each building's reported margin is actually generated by that building versus by the way corporate costs were allocated?* — Allocate shared expenses across operating units while preserving source transactions and reconciling unit-level results to company totals.
-- **[saas-finance-mrr-burn-rate-excel](https://github.com/HyVoid/saas-finance-mrr-burn-rate-excel)** — *Can we make this week's hiring, marketing, and vendor commitments without running out of cash before the books close?* — Track weekly cash burn pacing, MRR/ARR waterfall variance, retention metrics, and payroll costs against budget before month-end close.
-- **[startup-financial-model-excel](https://github.com/HyVoid/startup-financial-model-excel)** — *Will our growth plan run out of cash before cohort monetization catches up?* — Forecast multi-year cash burn, runway, unit economics, and fundraising dilution from bottom-up cohort and headcount assumptions.
-- **[investment-pool-nav-excel-template](https://github.com/HyVoid/investment-pool-nav-excel-template)** — *What is each participant actually owed based on their entry timing and current pool value?* — Track investment pool ownership continuously using NAV-based unit accounting.
-- **[family-loan-tracker-excel](https://github.com/HyVoid/family-loan-tracker-excel)** — *What is actually owed today after years of transfers and accrued interest?* — Reconcile long-term fund transfers and interest accruals into a current outstanding balance.
-- **[travel-agency-accounting-excel-template](https://github.com/HyVoid/travel-agency-accounting-excel-template)** — *Which tour bookings actually generate net profit and positive cash flow after supplier costs and B2B collections?* — Calculate per-booking tour job costs, gross margins, AR/AP settlement, and operating cash flow across multiple currencies.
-
-</details>
-
-<details>
-<summary><strong>🏗️ Construction, Real Estate & Lending Feasibility</strong></summary>
-
-- **[construction-job-costing-excel-template](https://github.com/HyVoid/construction-job-costing-excel-template)** — *Which contractor projects and customers are actually profitable after all job costs?* — Connect lead estimation, job execution, and actual cost tracking into a unified contractor profitability framework.
-- **[uk-residential-costing-software](https://github.com/HyVoid/uk-residential-costing-software)** — *Will this construction project actually hit its target margin once site logistics, waste factors, and trade rate changes are accounted for?* — Separate physical building quantities from volatile trade rates and site preliminaries to cascade commercial markups across tender budgets and client quotations.
-- **[real-estate-development-feasibility-excel](https://github.com/HyVoid/real-estate-development-feasibility-excel)** — *At what maximum land acquisition price does this development project become a bankable investment?* — Evaluate residential development opportunities by screening land comparables, estimating construction costs, and calculating profit-on-cost thresholds.
-- **[Multifamily-Value-Add-Acquisition-Model](https://github.com/HyVoid/Multifamily-Value-Add-Acquisition-Model)** — *Does this real estate acquisition still create equity value after renovation and operating assumptions?* — Evaluate multifamily acquisition returns under renovation financing and operating scenarios.
-- **[Real-Estate-Valuation-all-in-one-calculator](https://github.com/HyVoid/Real-Estate-Valuation-all-in-one-calculator)** — *What is a property worth under different valuation methods?* — Calculate property value across multiple valuation methods with tax and capital expenditure modeling.
-- **[RTL_Loan_Sizer_Pricer](https://github.com/HyVoid/RTL_Loan_Sizer_Pricer)** — *What financing structure is supportable under different borrower and collateral scenarios?* — Compare lending scenarios using risk-adjusted financing assumptions.
-
-</details>
+- **[Flora-Pastry-Coffee-Shop-Operating-Control-System](https://github.com/HyVoid/Flora-Pastry-Coffee-Shop-Operating-Control-System)** — Connects bakery and café recipe costing, daily sales, inventory consumption, and operating expenses into a unified shop-level profitability and cash flow model.
+- **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles estimated versus actual landed freight, duty, and drayage costs while auditing retailer remittance deductions to expose true SKU-level net margin.
+- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Models SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to verify wholesale pricing across customer segments.
+- **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Calculates parametric custom label pricing across substrate costs, setup fees, and quantity-tier discount breaks for packaging procurement and quoting.
+- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconciles Shopify storefront sales exports against SKU-level COGS, shared OPEX, and bank statements to verify direct-to-consumer profitability.
+- **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts upcoming liquidity and cash runway alongside raw material purchasing, production runs, and operating bills.
 
 ---
 
-## Questions, Feedback & Product Updates
+## License & Disclaimer
 
-This repository supports **Food Manufacturing Cost & Recipe Costing Calculator**. We actively maintain this toolkit and ship continuous improvements based on real operator workflows. Use the channels below to keep reproducible defects separate from general usage questions and product ideas:
+### License
 
-- **Report a reproducible technical issue:** [Open a Food Manufacturing Cost & Recipe Costing Calculator bug report](https://github.com/HyVoid/food-manufacturing-cost-calculator-excel/issues/new?template=bug-report.yml). Include the affected workflow, software environment, and steps to reproduce.
-- **Ask a usage question:** [Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Suggest an improvement or discuss a use case:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Follow product announcements:** [Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+The public documentation and open-source repository assets in this repository are licensed under the **Apache License 2.0** (see the [LICENSE](LICENSE) file for the complete license text). The commercial **Full Microsoft Excel Toolkit (`.xlsx`)** distributed through Theseus Workshop is governed by the product license and access terms specified on its official product page.
 
-### Privacy & Safe Examples
+### Disclaimer
 
-Do not publish customer, supplier, employee, property-owner, traveler, tenant, transaction, booking, payment, or other confidential business information in public GitHub Issues or Discussions. Do not attach unredacted accounting exports, bank statements, invoices, contracts, identity documents, credentials, or complete operational datasets.
+This workbook is a decision-support framework. Manufacturing accounting policies, inventory valuation methods (FIFO/LIFO), and tax depreciation schedules vary by jurisdiction. Always consult a certified CPA before applying these outputs to official tax filings or audited financial statements.
 
-Use synthetic examples wherever possible. If a real-world example is necessary, remove direct and indirect identifiers and commercially sensitive values. Column names, fabricated sample rows, approximate row counts, exact error messages, and expected-versus-actual results are usually enough to reproduce a problem.
+---
 
-For any free browser-based demo, do not upload production data until you have independently reviewed the demo's current privacy and data-handling information and confirmed that its use is appropriate. This README does not claim that browser data is processed only on your device or is never transmitted or retained.
+## Stay Connected with Theseus Workshop
 
-## License
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
 
-This project is licensed under the **Apache License 2.0**.
-See the **LICENSE** file for the complete license text.
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
 
-## Disclaimer
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
 
-This workbook is a decision-support framework. Manufacturing accounting policies, inventory valuation methods (FIFO/LIFO), and tax depreciation schedules vary globally. Always consult a certified CPA before applying these outputs to official tax filings or audited financial statements.
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your production costing and margin planning clearer, smoother, and more rewarding.
