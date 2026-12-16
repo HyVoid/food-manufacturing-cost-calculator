@@ -245,7 +245,7 @@ Explore adjacent Excel workflows that support related stages of food production,
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconciles estimated versus actual landed freight, duty, and drayage costs while auditing retailer remittance deductions to expose true SKU-level net margin.
 - **[B2B-Distribution-Pricing](https://github.com/HyVoid/B2B-Distribution-Pricing)** — Models SKU-level landed costs, cost-to-serve, and pocket-margin price waterfalls to verify wholesale pricing across customer segments.
 - **[custom-label-pricing-calculator](https://github.com/HyVoid/custom-label-pricing-calculator)** — Calculates parametric custom label pricing across substrate costs, setup fees, and quantity-tier discount breaks for packaging procurement and quoting.
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconciles Shopify storefront sales exports against SKU-level COGS, shared OPEX, and bank statements to verify direct-to-consumer profitability.
+- **[shopify-Financial-Reconciliation](https://github.com/HyVoid/shopify-Financial-Reconciliation)** — Reconciles Shopify storefront sales exports against SKU-level COGS, shared OPEX, and bank statements to verify direct-to-consumer profitability.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecasts upcoming liquidity and cash runway alongside raw material purchasing, production runs, and operating bills.
 
 ---
